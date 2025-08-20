@@ -5,9 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e6d3e93d-2e59-4a98-ac1e-e35f9bc3dcc7" name="Changes" comment="Adding the initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/petstore/endpoints/PetEndPoints.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/petstore/endpoints/PetEndPoints.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/petstore/utils/PetUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/petstore/utils/PetUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/petstore/tests/APITests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/petstore/tests/APITests.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -108,7 +108,15 @@
       <option name="project" value="LOCAL" />
       <updated>1755691170611</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Adding the initial commit">
+      <option name="closed" value="true" />
+      <created>1755691340512</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1755691340512</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">

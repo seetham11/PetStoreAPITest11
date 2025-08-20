@@ -14,14 +14,12 @@ import org.testng.annotations.Test;
 import java.util.Collections;
 import java.util.List;
 
-import static io.restassured.RestAssured.given;
-import static org.hamcrest.Matchers.notNullValue;
 
 public class APITests extends BaseTest {
 
     Faker faker=new Faker();
     Pet petPayload=new Pet();
-    enum Status { available, pending, sold};
+    enum Status { available, pending, sold}
 
     int petId;
 
@@ -36,7 +34,7 @@ public class APITests extends BaseTest {
     }
 
     @Test(priority = 0)
-    public void testPostPet() throws InterruptedException {
+    public void testPostPet() {
 
 
         Response postResponse = PetEndPoints.createPet(petPayload);

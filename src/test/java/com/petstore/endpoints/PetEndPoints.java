@@ -10,7 +10,7 @@ public class PetEndPoints {
     public static Response createPet(Pet payload)
     {
 
-        Response postResponse =
+        Response postPetResponse =
                 given()
                     .contentType(ContentType.JSON)
                     .accept(ContentType.JSON)
@@ -18,22 +18,22 @@ public class PetEndPoints {
                 .when()
                     .post(Routes.post_url);
 
-        return postResponse;
+        return postPetResponse;
     }
 
     public static Response getPetById(int petId)
     {
-        Response getResponse =
+        Response getPetResponse =
                 given()
                     .pathParam("petId", petId)
                 .when()
                     .post(Routes.get_url);
-        return getResponse;
+        return getPetResponse;
     }
 
     public static Response updataPet(int petId, Pet Payload)
     {
-        Response putResponse = given()
+        Response updateResponse = given()
                     .contentType(ContentType.JSON)
                     .accept(ContentType.JSON)
                     .body(Payload)
@@ -41,7 +41,7 @@ public class PetEndPoints {
                     .put(Routes.put_url)
                 .then()
                     .extract().response();
-        return putResponse;
+        return updateResponse;
     }
 
     public static Response deletePetById(int petId)
