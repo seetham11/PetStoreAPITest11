@@ -5,13 +5,12 @@ import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
 import static io.restassured.RestAssured.given;
-import static io.restassured.RestAssured.post;
 
 public class PetEndPoints {
     public static Response createPet(Pet payload)
     {
 
-        Response response =
+        Response postResponse =
                 given()
                     .contentType(ContentType.JSON)
                     .accept(ContentType.JSON)
@@ -19,22 +18,22 @@ public class PetEndPoints {
                 .when()
                     .post(Routes.post_url);
 
-        return response;
+        return postResponse;
     }
 
     public static Response getPetById(int petId)
     {
-        Response response =
+        Response getResponse =
                 given()
                     .pathParam("petId", petId)
                 .when()
                     .post(Routes.get_url);
-        return response;
+        return getResponse;
     }
 
     public static Response updataPet(int petId, Pet Payload)
     {
-        Response response = given()
+        Response putResponse = given()
                     .contentType(ContentType.JSON)
                     .accept(ContentType.JSON)
                     .body(Payload)
@@ -42,16 +41,16 @@ public class PetEndPoints {
                     .put(Routes.put_url)
                 .then()
                     .extract().response();
-        return response;
+        return putResponse;
     }
 
     public static Response deletePetById(int petId)
     {
-        Response response = given()
+        Response deleteResponse = given()
                     .pathParam("petId", petId)
                 .when()
                     .delete(Routes.delete_url);
-        return response;
+        return deleteResponse;
     }
 
     public static Response getPetByStatus(String status)

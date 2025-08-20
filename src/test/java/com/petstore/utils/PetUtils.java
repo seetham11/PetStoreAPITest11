@@ -1,14 +1,12 @@
 package com.petstore.utils;
 
 import com.petstore.endpoints.PetEndPoints;
-import com.petstore.endpoints.Routes;
 import io.restassured.response.Response;
 
 import java.util.concurrent.TimeUnit;
 
-import static io.restassured.RestAssured.given;
 import static org.awaitility.Awaitility.await;
-import static org.hamcrest.Matchers.equalTo;
+
 
 public class PetUtils {
 
