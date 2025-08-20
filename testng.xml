@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/SeleniumAutomation/PetStore/untitled">
+        <classes>
+            <class name="com.petstore.tests.APITests">
+                <methods>
+                    <include name="testPostPet"/>
+                    <include name="testGetPetById"/>
+                    <include name="testUpdatePet"/>
+                    <include name="testDeletePet"/>
+                    <include name="testGetPetByStatus"/>
+                    <include name="testNonExistsPet"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
